@@ -4,7 +4,7 @@ Upload all files to one folder on any web server and open index.html:
   index.html           the page
   overlay-replanting.mp4      film over the farm image, with replanting (11.0 MB)
   overlay-no-replanting.mp4   film over the farm image, without replanting (10.4 MB)
-  overlay-traps-replanting.mp4     the same, with replanting and six monitoring traps (11.7 MB)
+  overlay-traps-replanting.mp4     the same, with replanting and six monitoring traps (11.6 MB)
   overlay-traps-no-replanting.mp4  the same, without replanting, with six monitoring traps (10.9 MB)
 
 Keep the files together: the page finds the films by their names,
@@ -23,3 +23,5 @@ georeferenced; the platform interface was cropped and patched out (24 Nov 2026).
 The trap films (28 Nov 2026) show the same epidemic, palm for palm, with
 six monitoring traps at random points chosen so that all six, with their
 whole 50 m catchments, fall inside the picture (not the main page's six).
+Since 1 Dec 2026 each trap catches 3 % of the females landing in its
+catchment (10 % before; the main page's traps still use 10 %).
