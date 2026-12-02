@@ -6,6 +6,8 @@ Upload all files to one folder on any web server and open index.html:
   overlay-no-replanting.mp4   film over the farm image, without replanting (10.4 MB)
   overlay-traps-replanting.mp4     the same, with replanting and six monitoring traps (11.6 MB)
   overlay-traps-no-replanting.mp4  the same, without replanting, with six monitoring traps (10.9 MB)
+  overlay-traps4-replanting.mp4    with replanting, four traps with a sparse catch (11.5 MB)
+  overlay-traps4-no-replanting.mp4 without replanting, four traps with a sparse catch (10.8 MB)
 
 Keep the files together: the page finds the films by their names,
 relative to itself. No server code is needed. The fonts load from Google Fonts; if that is blocked, the page falls back to system fonts.
@@ -25,3 +27,7 @@ six monitoring traps at random points chosen so that all six, with their
 whole 50 m catchments, fall inside the picture (not the main page's six).
 Since 1 Dec 2026 each trap catches 3 % of the females landing in its
 catchment (10 % before; the main page's traps still use 10 %).
+
+The four-trap films (2 Dec 2026) keep traps 1, 2, 3 and 5 (the two
+nearest the introduction removed), each catching 0.5 % of the females
+landing in its catchment.
