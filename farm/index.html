@@ -108,7 +108,7 @@ ul { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; }
   <header>
     <div class="eyebrow">Red palm weevil · date palms at 8 m · one frame per day</div>
     <h1>Six years after a 2 × 2 introduction</h1>
-    <p class="lede">Four palms are infested on 1 January of year 1. Choose whether dead palms are replanted or left to stand, and whether to show six monitoring traps or four with a sparse catch. Each simulation runs from day 1 to day 2190 and is drawn over an aerial image of a date-palm farm. The farm image is for demonstration purposes only.</p>
+    <p class="lede">Four palms are infested on 1 January of year 1. Choose whether dead palms are replanted or left to stand, and whether to show six monitoring traps or four catching 1 %. Each simulation runs from day 1 to day 2190 and is drawn over an aerial image of a date-palm farm. The farm image is for demonstration purposes only.</p>
   </header>
 
   <div class="choice">
@@ -119,7 +119,7 @@ ul { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; }
     <div class="switch" role="radiogroup" aria-label="Monitoring traps">
       <input type="radio" name="traps" id="opt-notraps" value="off" checked><label for="opt-notraps">No traps</label>
       <input type="radio" name="traps" id="opt-traps" value="on"><label for="opt-traps">Six traps</label>
-      <input type="radio" name="traps" id="opt-traps4" value="four"><label for="opt-traps4">Four traps, sparse catch</label>
+      <input type="radio" name="traps" id="opt-traps4" value="four"><label for="opt-traps4">Four traps, 1 %</label>
     </div>
     <span class="choice-note" id="choice-note">Dead palms are replaced, on average 200 days after they die.</span>
   </div>
@@ -129,8 +129,8 @@ ul { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; }
     <video id="v-without" src="overlay-no-replanting.mp4" muted playsinline preload="auto" aria-label="Simulation without replanting" hidden></video>
     <video id="v-with-traps" class="traps" src="overlay-traps-replanting.mp4" muted playsinline preload="metadata" aria-label="Simulation with replanting and monitoring traps" hidden></video>
     <video id="v-without-traps" class="traps" src="overlay-traps-no-replanting.mp4" muted playsinline preload="metadata" aria-label="Simulation without replanting, with monitoring traps" hidden></video>
-    <video id="v-with-traps4" class="traps" src="overlay-traps4-replanting.mp4" muted playsinline preload="metadata" aria-label="Simulation with replanting and four monitoring traps with a sparse catch" hidden></video>
-    <video id="v-without-traps4" class="traps" src="overlay-traps4-no-replanting.mp4" muted playsinline preload="metadata" aria-label="Simulation without replanting, with four monitoring traps with a sparse catch" hidden></video>
+    <video id="v-with-traps4" class="traps" src="overlay-traps4-replanting.mp4" muted playsinline preload="metadata" aria-label="Simulation with replanting and four monitoring traps catching 1 %" hidden></video>
+    <video id="v-without-traps4" class="traps" src="overlay-traps4-no-replanting.mp4" muted playsinline preload="metadata" aria-label="Simulation without replanting, with four monitoring traps catching 1 %" hidden></video>
   </div>
 
   <div class="transport" role="group" aria-label="Playback">
@@ -172,7 +172,7 @@ ul { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; }
     <p>The simulated orchard is a regular 8 m grid laid over the planting. The image is not georeferenced: the grid was matched to the crowns on one block, so elsewhere a drawn palm can sit up to half a spacing off a real crown.</p>
     <p>Palms die on average 9.3 months after infestation (median 8.9, 10–90 % 5–14 months): about 2 months to symptoms, then a collapse spread over four hidden stages. Fewer than 1 % die within 3 months. The first black palm appears in June of year 1 without replanting and in August with it: the fastest of the four introduced palms in each simulation.</p>
     <p>The traps only watch: each one catches a small share of the females that land within 50 m of it, and the catches are not taken out of the population, so the spread is exactly the same with traps shown or hidden. Each trap catches 3 % of the females that land in its catchment, a placeholder until it is fitted to dashboard counts (the main page's traps catch 10 %). Each trap and its whole circle had to fit inside the picture, which covers the middle of the orchard, so these six traps ended up close to where the infestation starts. They catch their first female in the first spring, while the infestation is still small, but for three years most weeks catch nothing; the catch then grows year by year with the whole orchard's flying females (about 0.5–1.3 females per trap per week in year 6). On the <a href="../#traps">main page</a>, six traps spread at random over the whole orchard catch almost nothing for the first three years. How early traps see a new infestation depends strongly on where they stand relative to it.</p>
-    <p><b>Four traps, sparse catch.</b> The same epidemic with traps 1, 2, 3 and 5 only: the two traps nearest the introduction are removed, and each remaining trap catches 0.5 % of the females that land in its catchment (a placeholder, chosen so that summer catches are as rare as in the field). The numbers next to the triangles are the original trap numbers. Nothing is caught in year 1; the first female is caught in spring of year 2. In year 6 the catch is about 0.1–0.2 females per trap per week. In July–September of years 5 and 6, 19 of 27 weeks with replanting and 22 of 27 without catch nothing in any of the four traps, and most of the other weeks catch a single female.</p>
+    <p><b>Four traps, 1 %.</b> The same epidemic with traps 1, 2, 3 and 5 only: the two traps nearest the introduction are removed, and each remaining trap catches 1 % of the females that land in its catchment (a placeholder). The numbers next to the triangles are the original trap numbers. Nothing is caught in year 1; the first female is caught in spring of year 2. In year 6 the catch is about 0.4 females per trap per week with replanting and 0.16 without. In July–September of years 5 and 6, 15 of 27 weeks with replanting and 19 of 27 without catch nothing in any of the four traps, and most of the other weeks catch a single female.</p>
   </section>
 </div>
 
