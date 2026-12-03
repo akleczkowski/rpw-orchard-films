@@ -8,10 +8,10 @@ Upload all files to one folder on any web server and open index.html:
   overlay-traps-no-replanting.mp4  the same, without replanting, six monitoring traps catching 3 % (10.9 MB)
   overlay-traps4-replanting.mp4    with replanting, four traps catching 1 % (11.5 MB)
   overlay-traps4-no-replanting.mp4 without replanting, four traps catching 1 % (10.8 MB)
-  overlay-traps10-replanting.mp4      other version: with replanting, six traps catching 10 % (11.7 MB)
-  overlay-traps10-no-replanting.mp4   other version: without replanting, six traps catching 10 % (10.9 MB)
-  overlay-traps4low-replanting.mp4    other version: with replanting, four traps catching 0.5 % (11.5 MB)
-  overlay-traps4low-no-replanting.mp4 other version: without replanting, four traps catching 0.5 % (10.8 MB)
+  overlay-traps10-replanting.mp4      with replanting, six traps catching 10 % (11.7 MB)
+  overlay-traps10-no-replanting.mp4   without replanting, six traps catching 10 % (10.9 MB)
+  overlay-traps4low-replanting.mp4    with replanting, four traps catching 0.5 % (11.5 MB)
+  overlay-traps4low-no-replanting.mp4 without replanting, four traps catching 0.5 % (10.8 MB)
 
 Ten films, 111.0 MB in all (116.4 million bytes); the largest is 11.7 MB.
 
@@ -38,8 +38,9 @@ The four-trap films (2 Dec 2026) keep traps 1, 2, 3 and 5 (the two
 nearest the introduction removed), each catching 1 % of the females
 landing in its catchment (0.5 % in the first version of 2 Dec).
 
-Since 2 Dec 2026 the page also keeps the two earlier versions under
-"Other versions": six traps catching 10 % (the films on the page before
-1 Dec) and four traps catching 0.5 % (the first four-trap version).
+Since 2 Dec 2026 the page also keeps the two earlier versions: six traps
+catching 10 % (the films on the page before 1 Dec) and four traps catching
+0.5 % (the first four-trap version). Since 3 Dec all five options sit in
+one row, ordered by catch: No traps, four 0.5 %, four 1 %, six 3 %, six 10 %.
 Address shortcuts: #traps (six, 3 %), #traps4 (four, 1 %), #traps10,
 #traps4low.

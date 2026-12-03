@@ -62,10 +62,6 @@ h2 { font: 600 20px/1.2 var(--f-display); margin: 0; text-wrap: balance; }
 .switch input:checked + label { background: var(--accent); color: var(--accent-fg); }
 .switch input:focus-visible + label { outline: 2px solid var(--accent); outline-offset: 2px; }
 .choice-note { color: var(--muted); font-size: 14px; }
-.choice.other { margin-top: -14px; gap: 6px 10px; }
-.other-label { font: 500 11px/1.3 var(--f-data); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
-.switch.small { padding: 2px; border-radius: 7px; }
-.switch.small label { font-size: 12px; padding: 6px 10px; }
 
 /* film */
 .mount { background: #fff; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; line-height: 0; }
@@ -112,7 +108,7 @@ ul { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; }
   <header>
     <div class="eyebrow">Red palm weevil · date palms at 8 m · one frame per day</div>
     <h1>Six years after a 2 × 2 introduction</h1>
-    <p class="lede">Four palms are infested on 1 January of year 1. Choose whether dead palms are replanted or left to stand, and whether to show six monitoring traps catching 3 % or four catching 1 % (two other trap versions are kept below the switch). Each simulation runs from day 1 to day 2190 and is drawn over an aerial image of a date-palm farm. The farm image is for demonstration purposes only.</p>
+    <p class="lede">Four palms are infested on 1 January of year 1. Choose whether dead palms are replanted or left to stand, and whether to show monitoring traps: four traps catching 0.5 % or 1 % of the females that land near them, or six catching 3 % or 10 %. Each simulation runs from day 1 to day 2190 and is drawn over an aerial image of a date-palm farm. The farm image is for demonstration purposes only.</p>
   </header>
 
   <div class="choice">
@@ -122,17 +118,12 @@ ul { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; }
     </div>
     <div class="switch" role="radiogroup" aria-label="Monitoring traps">
       <input type="radio" name="traps" id="opt-notraps" value="off" checked><label for="opt-notraps">No traps</label>
-      <input type="radio" name="traps" id="opt-traps" value="on"><label for="opt-traps">Six traps, 3 %</label>
+      <input type="radio" name="traps" id="opt-traps4low" value="fourlow"><label for="opt-traps4low">Four traps, 0.5 %</label>
       <input type="radio" name="traps" id="opt-traps4" value="four"><label for="opt-traps4">Four traps, 1 %</label>
+      <input type="radio" name="traps" id="opt-traps" value="on"><label for="opt-traps">Six traps, 3 %</label>
+      <input type="radio" name="traps" id="opt-traps10" value="ten"><label for="opt-traps10">Six traps, 10 %</label>
     </div>
     <span class="choice-note" id="choice-note">Dead palms are replaced, on average 200 days after they die.</span>
-  </div>
-  <div class="choice other">
-    <span class="other-label" id="other-label">Other versions</span>
-    <div class="switch small" role="radiogroup" aria-labelledby="other-label">
-      <input type="radio" name="traps" id="opt-traps10" value="ten"><label for="opt-traps10">Six traps, 10 %</label>
-      <input type="radio" name="traps" id="opt-traps4low" value="fourlow"><label for="opt-traps4low">Four traps, 0.5 %</label>
-    </div>
   </div>
 
   <div class="mount">
